@@ -1,0 +1,150 @@
+{
+    "camera": "Tello",
+    "image_width": 960,
+    "image_height": 720,
+    "pattern_size": [
+        9,
+        6
+    ],
+    "square_size_mm": 20.0,
+    "valid_images": 20,
+    "camera_matrix": [
+        [
+            898.5495249923856,
+            0.0,
+            477.0121850207936
+        ],
+        [
+            0.0,
+            898.0277205095084,
+            380.008164590159
+        ],
+        [
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "distortion_coefficients": [
+        -0.038482966546924215,
+        0.011587300801362348,
+        0.0003285625697989842,
+        0.0010919090632606125,
+        0.20072359776483373
+    ],
+    "fx": 898.5495249923856,
+    "fy": 898.0277205095084,
+    "cx": 477.0121850207936,
+    "cy": 380.008164590159,
+    "optical_flow_width": 480,
+    "optical_flow_height": 360,
+    "optical_flow_camera_matrix": [
+        [
+            449.2747624961928,
+            0.0,
+            238.2560925103968
+        ],
+        [
+            0.0,
+            449.0138602547542,
+            189.7540822950795
+        ],
+        [
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "flow_fx": 449.2747624961928,
+    "flow_fy": 449.0138602547542,
+    "flow_cx": 238.2560925103968,
+    "flow_cy": 189.7540822950795,
+    "rms_reprojection_error": 0.12681755416774346,
+    "mean_reprojection_error": 0.12309592925012111,
+    "max_reprojection_error": 0.19808782637119293,
+    "quality": "GOOD",
+    "calibration_verified": false,
+    "ready_for_control": false,
+    "image_errors": [
+        {
+            "filename": "calibration_1798301809407929500.png",
+            "rms_error": 0.13732941448688507
+        },
+        {
+            "filename": "calibration_1798301815937766300.png",
+            "rms_error": 0.08690924197435379
+        },
+        {
+            "filename": "calibration_1798301823620824600.png",
+            "rms_error": 0.15776562690734863
+        },
+        {
+            "filename": "calibration_1798301827226334200.png",
+            "rms_error": 0.10071524232625961
+        },
+        {
+            "filename": "calibration_1798301831429904400.png",
+            "rms_error": 0.10813293606042862
+        },
+        {
+            "filename": "calibration_1798301843473275700.png",
+            "rms_error": 0.1001337319612503
+        },
+        {
+            "filename": "calibration_1798301846140769200.png",
+            "rms_error": 0.0896681472659111
+        },
+        {
+            "filename": "calibration_1798301849984112100.png",
+            "rms_error": 0.09580270200967789
+        },
+        {
+            "filename": "calibration_1798301854221839500.png",
+            "rms_error": 0.10537049174308777
+        },
+        {
+            "filename": "calibration_1798301856949753200.png",
+            "rms_error": 0.19808782637119293
+        },
+        {
+            "filename": "calibration_1798301868756105200.png",
+            "rms_error": 0.160192608833313
+        },
+        {
+            "filename": "calibration_1798301874749516600.png",
+            "rms_error": 0.16698937118053436
+        },
+        {
+            "filename": "calibration_1798301877561078800.png",
+            "rms_error": 0.16443143784999847
+        },
+        {
+            "filename": "calibration_1798301879402438100.png",
+            "rms_error": 0.12833186984062195
+        },
+        {
+            "filename": "calibration_1798301882626146100.png",
+            "rms_error": 0.12602390348911285
+        },
+        {
+            "filename": "calibration_1798301885541047400.png",
+            "rms_error": 0.11986787617206573
+        },
+        {
+            "filename": "calibration_1798301889149796100.png",
+            "rms_error": 0.09706731885671616
+        },
+        {
+            "filename": "calibration_1798301893406042400.png",
+            "rms_error": 0.09757886081933975
+        },
+        {
+            "filename": "calibration_1798301906537154500.png",
+            "rms_error": 0.10220758616924286
+        },
+        {
+            "filename": "calibration_1798301909394837200.png",
+            "rms_error": 0.11931239068508148
+        }
+    ]
+}
